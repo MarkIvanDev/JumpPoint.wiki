@@ -9,7 +9,7 @@ More than just a modern file manager. Jump Point makes managing your files and d
 + Revolutionize your workflow through App Links
 + and many many more...
 
-#### Download
+## Download
 [Download Jump Point from the Microsoft Store](https://www.microsoft.com/store/apps/9PL7B4PZ0HS0)
 
 ## Supported Items
@@ -23,5 +23,5 @@ These are the items that Jump Point currently support:
 
 ## App Activation
 You can integrate Jump Point to your workflow through the following ways:
-+ Protocol Activation
-+ Command Line Activation
++ [Protocol Activation](./Protocol-Activation)
++ [Command Line Activation](./Command-Line-Activation)
