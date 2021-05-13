@@ -6,3 +6,6 @@
 * App Activation
     - [Protocol Activation](./Protocol-Activation)
     - [Command Line Activation](./Command-Line-Activation)
+* [App Extensions](./App-Extensions)
+    - [Tool Extension](./Tool-Extension)
+    - [App Link Provider Extension](./App-Link-Provider-Extension)
