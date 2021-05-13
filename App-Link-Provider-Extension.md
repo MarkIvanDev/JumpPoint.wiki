@@ -1,0 +1,1 @@
+Although Jump Point supports App Link Provider Extensions right now, it is recommended to wait for a future update that will let the extension be implemented as an App Service. Currently, the extension can only be implemented as a modal window which was used to implement the Create App Link Manually feature in Jump Point.
