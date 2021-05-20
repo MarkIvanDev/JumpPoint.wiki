@@ -1,6 +1,6 @@
-Tool Extensions can implemented as a modal window (through [Protocol for Results activation](https://docs.microsoft.com/en-us/windows/uwp/launch-resume/how-to-launch-an-app-for-results)) or as a background task (through [App Services](https://docs.microsoft.com/en-us/windows/uwp/launch-resume/how-to-create-and-consume-an-app-service)).
+Tool Extensions can be implemented as a modal window (through [Protocol for Results activation](https://docs.microsoft.com/en-us/windows/uwp/launch-resume/how-to-launch-an-app-for-results)) or as a background task (through [App Services](https://docs.microsoft.com/en-us/windows/uwp/launch-resume/how-to-create-and-consume-an-app-service)).
 
-Currently, Tool extensions can only process **files**. _(Directories, Workspaces, and AppLinks will be supported in a future update.)_
+Currently, Tool extensions can only process **files** (as of v1.8.4) and **directories** (as of v1.8.5). _(Workspaces and AppLinks will be supported in a future update.)_
 
 ### Details
 
@@ -13,6 +13,7 @@ Service|string|App Service that will be invoked by Jump Point if tool is a backg
 Group|string|optional; default - empty; Tool's group name
 FileTypes|string|optional; default - empty; Semicolon delimited list of file types supported by the tool. Empty means that the tool does not support files. If you want to support all file types, set this to `.`
 IncludeFileTokens|bool|optional; default - false; If your app does not have `broadFileSystemAccess` capability, you could request file tokens from Jump Point that your app could redeem through `SharedStorageAccessManager`. Note that even if IncludeFileTokens is false, Jump Point will still include tokens for files that have unmounted paths.
+SupportsDirectories|bool|optional; default - false;
 
 Here is the snippet for the MD5 Hash tool available in Jump Point
 ```
@@ -55,6 +56,9 @@ ToolPayload|string|Token of the file that contains the data in json array
 
 #### 1. Hash Functions
 Compute for the MD5, SHA-1, SHA-256, SHA-384, and SHA-512 of the selected files.
+
+#### 2. Photo Tools
+Rotate Left, Rotate Right, Flip Horizontal, Flip Vertical, and Set as Wallpaper.
 
 
 ***
